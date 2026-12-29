@@ -11,6 +11,11 @@
       "url": "https://raw.githubusercontent.com/velonyapp/conversation/dev/openapi.yaml"
     },
     {
+      "title": "AI API",
+      "slug": "ai",
+      "url": "https://raw.githubusercontent.com/velonyapp/ai/dev/openapi.yaml"
+    },
+    {
       "title": "Asset API",
       "slug": "asset",
       "url": "https://raw.githubusercontent.com/velonyapp/asset/dev/openapi.yaml"
